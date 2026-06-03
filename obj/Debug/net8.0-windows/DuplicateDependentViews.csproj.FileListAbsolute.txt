@@ -1,0 +1,12 @@
+C:\Users\h2eddbeh\Desktop\RevitAddIn\DuplicateDependentViews\bin\Debug\net8.0-windows\DuplicateDependentViews.deps.json
+C:\Users\h2eddbeh\Desktop\RevitAddIn\DuplicateDependentViews\bin\Debug\net8.0-windows\DuplicateDependentViews.dll
+C:\Users\h2eddbeh\Desktop\RevitAddIn\DuplicateDependentViews\bin\Debug\net8.0-windows\DuplicateDependentViews.pdb
+C:\Users\h2eddbeh\Desktop\RevitAddIn\DuplicateDependentViews\obj\Debug\net8.0-windows\DuplicateDependentViews.csproj.AssemblyReference.cache
+C:\Users\h2eddbeh\Desktop\RevitAddIn\DuplicateDependentViews\obj\Debug\net8.0-windows\DuplicateDependentViews.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\h2eddbeh\Desktop\RevitAddIn\DuplicateDependentViews\obj\Debug\net8.0-windows\DuplicateDependentViews.AssemblyInfoInputs.cache
+C:\Users\h2eddbeh\Desktop\RevitAddIn\DuplicateDependentViews\obj\Debug\net8.0-windows\DuplicateDependentViews.AssemblyInfo.cs
+C:\Users\h2eddbeh\Desktop\RevitAddIn\DuplicateDependentViews\obj\Debug\net8.0-windows\DuplicateDependentViews.csproj.CoreCompileInputs.cache
+C:\Users\h2eddbeh\Desktop\RevitAddIn\DuplicateDependentViews\obj\Debug\net8.0-windows\DuplicateDependentViews.dll
+C:\Users\h2eddbeh\Desktop\RevitAddIn\DuplicateDependentViews\obj\Debug\net8.0-windows\refint\DuplicateDependentViews.dll
+C:\Users\h2eddbeh\Desktop\RevitAddIn\DuplicateDependentViews\obj\Debug\net8.0-windows\DuplicateDependentViews.pdb
+C:\Users\h2eddbeh\Desktop\RevitAddIn\DuplicateDependentViews\obj\Debug\net8.0-windows\ref\DuplicateDependentViews.dll

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Name>Duplicate Dependent Views</Name>
+    <Assembly>DuplicateDependentViews.dll</Assembly>
+    <AddInId>8b9c2a1d-4e5f-6a7b-8c9d-0e1f2a3b4c5d</AddInId>
+    <FullClassName>AlignViewportCommand.DuplicateDependentViewsCommand</FullClassName>
+    <Text>Duplicate Views</Text>
+    <Description>Copies a comprehensive floor plan and its cropped dependent views to other levels.</Description>
+    <VendorId>Brett Hartman</VendorId>
+    <VendorDescription>US Army Corps of Engineers</VendorDescription>
+  </AddIn>
+</RevitAddIns>
